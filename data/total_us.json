@@ -4,10 +4,10 @@
   "source": "U.S. Energy Information Administration (EIA)",
   "series_id": "MCRFPUS2",
   "frequency": "monthly",
-  "last_updated": "2026-11-01 14:33",
+  "last_updated": "2026-12-02 05:04",
   "latest": {
-    "date": "2026-08",
-    "value": 13.965
+    "date": "2026-09",
+    "value": 13.991
   },
   "data": [
     {
@@ -5124,11 +5124,15 @@
     },
     {
       "date": "2026-07",
-      "value": 13.946
+      "value": 13.944
     },
     {
       "date": "2026-08",
-      "value": 13.965
+      "value": 13.971
+    },
+    {
+      "date": "2026-09",
+      "value": 13.991
     }
   ]
 }

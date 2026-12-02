@@ -3,9 +3,9 @@
   "units": "million barrels per day",
   "source": "U.S. Energy Information Administration (EIA), Short-Term Energy Outlook (STEO)",
   "frequency": "monthly",
-  "actuals_through": "2026-08",
-  "note": "The 5 named basins and 'Rest of L48' begin Dec 2008; Alaska and the Federal Gulf go back to 1990. Months after 2026-08 are STEO forecast, shown dashed.",
-  "last_updated": "2026-11-01 14:33",
+  "actuals_through": "2026-09",
+  "note": "The 5 named basins and 'Rest of L48' begin Dec 2008; Alaska and the Federal Gulf go back to 1990. Months after 2026-09 are STEO forecast, shown dashed.",
+  "last_updated": "2026-12-02 05:04",
   "regions": [
     {
       "name": "Permian",
@@ -918,242 +918,242 @@
         },
         {
           "date": "2024-01",
-          "value": 5.94722,
+          "value": 5.94686,
           "forecast": false
         },
         {
           "date": "2024-02",
-          "value": 6.18545,
+          "value": 6.18512,
           "forecast": false
         },
         {
           "date": "2024-03",
-          "value": 6.24821,
+          "value": 6.24679,
           "forecast": false
         },
         {
           "date": "2024-04",
-          "value": 6.25105,
+          "value": 6.2492,
           "forecast": false
         },
         {
           "date": "2024-05",
-          "value": 6.26499,
+          "value": 6.26381,
           "forecast": false
         },
         {
           "date": "2024-06",
-          "value": 6.3098,
+          "value": 6.30886,
           "forecast": false
         },
         {
           "date": "2024-07",
-          "value": 6.31835,
+          "value": 6.31714,
           "forecast": false
         },
         {
           "date": "2024-08",
-          "value": 6.43781,
+          "value": 6.43749,
           "forecast": false
         },
         {
           "date": "2024-09",
-          "value": 6.42657,
+          "value": 6.42654,
           "forecast": false
         },
         {
           "date": "2024-10",
-          "value": 6.51915,
+          "value": 6.51899,
           "forecast": false
         },
         {
           "date": "2024-11",
-          "value": 6.5159,
+          "value": 6.51575,
           "forecast": false
         },
         {
           "date": "2024-12",
-          "value": 6.44868,
+          "value": 6.44853,
           "forecast": false
         },
         {
           "date": "2025-01",
-          "value": 6.26801,
+          "value": 6.26811,
           "forecast": false
         },
         {
           "date": "2025-02",
-          "value": 6.35572,
+          "value": 6.35565,
           "forecast": false
         },
         {
           "date": "2025-03",
-          "value": 6.49588,
+          "value": 6.49589,
           "forecast": false
         },
         {
           "date": "2025-04",
-          "value": 6.51498,
+          "value": 6.51505,
           "forecast": false
         },
         {
           "date": "2025-05",
-          "value": 6.507,
+          "value": 6.50694,
           "forecast": false
         },
         {
           "date": "2025-06",
-          "value": 6.51508,
+          "value": 6.51502,
           "forecast": false
         },
         {
           "date": "2025-07",
-          "value": 6.64553,
+          "value": 6.64603,
           "forecast": false
         },
         {
           "date": "2025-08",
-          "value": 6.6704,
+          "value": 6.66971,
           "forecast": false
         },
         {
           "date": "2025-09",
-          "value": 6.71493,
+          "value": 6.71378,
           "forecast": false
         },
         {
           "date": "2025-10",
-          "value": 6.75367,
+          "value": 6.75113,
           "forecast": false
         },
         {
           "date": "2025-11",
-          "value": 6.80495,
+          "value": 6.80158,
           "forecast": false
         },
         {
           "date": "2025-12",
-          "value": 6.71846,
+          "value": 6.71675,
           "forecast": false
         },
         {
           "date": "2026-01",
-          "value": 6.359,
+          "value": 6.35966,
           "forecast": false
         },
         {
           "date": "2026-02",
-          "value": 6.78954,
+          "value": 6.79024,
           "forecast": false
         },
         {
           "date": "2026-03",
-          "value": 6.75211,
+          "value": 6.75297,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 6.85513,
+          "value": 6.84603,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 6.86196,
+          "value": 6.85388,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 6.77659,
+          "value": 6.78235,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 6.85331,
+          "value": 6.84798,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 6.86152,
+          "value": 6.82198,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 6.86727,
-          "forecast": true
+          "value": 6.83739,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 6.89142,
+          "value": 6.88128,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 6.91629,
+          "value": 6.89711,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 6.95949,
+          "value": 6.96393,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 6.90734,
+          "value": 6.90716,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 7.0011,
+          "value": 6.99859,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 7.02378,
+          "value": 7.02281,
           "forecast": true
         },
         {
           "date": "2027-04",
-          "value": 7.05002,
+          "value": 7.05167,
           "forecast": true
         },
         {
           "date": "2027-05",
-          "value": 7.08266,
+          "value": 7.08719,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 7.12041,
+          "value": 7.12762,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 7.15985,
+          "value": 7.16865,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 7.19719,
+          "value": 7.20727,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 7.23198,
+          "value": 7.24195,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 7.26286,
+          "value": 7.27173,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 7.28808,
+          "value": 7.29716,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 7.30797,
+          "value": 7.3173,
           "forecast": true
         }
       ]
@@ -2069,12 +2069,12 @@
         },
         {
           "date": "2024-01",
-          "value": 1.14237,
+          "value": 1.14238,
           "forecast": false
         },
         {
           "date": "2024-02",
-          "value": 1.2981,
+          "value": 1.29811,
           "forecast": false
         },
         {
@@ -2099,27 +2099,27 @@
         },
         {
           "date": "2024-07",
-          "value": 1.2189,
+          "value": 1.21891,
           "forecast": false
         },
         {
           "date": "2024-08",
-          "value": 1.23419,
+          "value": 1.2342,
           "forecast": false
         },
         {
           "date": "2024-09",
-          "value": 1.25743,
+          "value": 1.25744,
           "forecast": false
         },
         {
           "date": "2024-10",
-          "value": 1.2393,
+          "value": 1.23931,
           "forecast": false
         },
         {
           "date": "2024-11",
-          "value": 1.28913,
+          "value": 1.28914,
           "forecast": false
         },
         {
@@ -2154,7 +2154,7 @@
         },
         {
           "date": "2025-06",
-          "value": 1.2309,
+          "value": 1.23089,
           "forecast": false
         },
         {
@@ -2179,132 +2179,132 @@
         },
         {
           "date": "2025-11",
-          "value": 1.2593,
+          "value": 1.25931,
           "forecast": false
         },
         {
           "date": "2025-12",
-          "value": 1.18841,
+          "value": 1.18842,
           "forecast": false
         },
         {
           "date": "2026-01",
-          "value": 1.18333,
+          "value": 1.18334,
           "forecast": false
         },
         {
           "date": "2026-02",
-          "value": 1.18234,
+          "value": 1.18235,
           "forecast": false
         },
         {
           "date": "2026-03",
-          "value": 1.18375,
+          "value": 1.18358,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 1.1952,
+          "value": 1.19499,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 1.17665,
+          "value": 1.17642,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 1.20817,
+          "value": 1.20976,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 1.20734,
+          "value": 1.20659,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 1.2095,
+          "value": 1.21826,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 1.20937,
-          "forecast": true
+          "value": 1.20845,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 1.20395,
+          "value": 1.20634,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 1.20226,
+          "value": 1.19725,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 1.19094,
+          "value": 1.18395,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 1.18393,
+          "value": 1.18665,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 1.17878,
+          "value": 1.17915,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 1.171,
+          "value": 1.16948,
           "forecast": true
         },
         {
           "date": "2027-04",
-          "value": 1.16961,
+          "value": 1.1671,
           "forecast": true
         },
         {
           "date": "2027-05",
-          "value": 1.17304,
+          "value": 1.17013,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 1.18136,
+          "value": 1.17795,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 1.19197,
+          "value": 1.18801,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 1.20192,
+          "value": 1.19743,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 1.21004,
+          "value": 1.20505,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 1.21368,
+          "value": 1.20825,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 1.20995,
+          "value": 1.20402,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 1.20012,
+          "value": 1.19364,
           "forecast": true
         }
       ]
@@ -3220,87 +3220,87 @@
         },
         {
           "date": "2024-01",
-          "value": 1.03961,
+          "value": 1.03996,
           "forecast": false
         },
         {
           "date": "2024-02",
-          "value": 1.0897,
+          "value": 1.09008,
           "forecast": false
         },
         {
           "date": "2024-03",
-          "value": 1.10392,
+          "value": 1.10543,
           "forecast": false
         },
         {
           "date": "2024-04",
-          "value": 1.14855,
+          "value": 1.15045,
           "forecast": false
         },
         {
           "date": "2024-05",
-          "value": 1.18595,
+          "value": 1.1872,
           "forecast": false
         },
         {
           "date": "2024-06",
-          "value": 1.18046,
+          "value": 1.18148,
           "forecast": false
         },
         {
           "date": "2024-07",
-          "value": 1.15675,
+          "value": 1.15768,
           "forecast": false
         },
         {
           "date": "2024-08",
-          "value": 1.19132,
+          "value": 1.19159,
           "forecast": false
         },
         {
           "date": "2024-09",
-          "value": 1.20322,
+          "value": 1.20321,
           "forecast": false
         },
         {
           "date": "2024-10",
-          "value": 1.21411,
+          "value": 1.21419,
           "forecast": false
         },
         {
           "date": "2024-11",
-          "value": 1.16995,
+          "value": 1.17004,
           "forecast": false
         },
         {
           "date": "2024-12",
-          "value": 1.13816,
+          "value": 1.13825,
           "forecast": false
         },
         {
           "date": "2025-01",
-          "value": 1.10644,
+          "value": 1.10631,
           "forecast": false
         },
         {
           "date": "2025-02",
-          "value": 1.16994,
+          "value": 1.16993,
           "forecast": false
         },
         {
           "date": "2025-03",
-          "value": 1.18048,
+          "value": 1.18041,
           "forecast": false
         },
         {
           "date": "2025-04",
-          "value": 1.19602,
+          "value": 1.1959,
           "forecast": false
         },
         {
           "date": "2025-05",
-          "value": 1.19433,
+          "value": 1.19432,
           "forecast": false
         },
         {
@@ -3310,152 +3310,152 @@
         },
         {
           "date": "2025-07",
-          "value": 1.20261,
+          "value": 1.20196,
           "forecast": false
         },
         {
           "date": "2025-08",
-          "value": 1.18236,
+          "value": 1.18274,
           "forecast": false
         },
         {
           "date": "2025-09",
-          "value": 1.14473,
+          "value": 1.14604,
           "forecast": false
         },
         {
           "date": "2025-10",
-          "value": 1.10315,
+          "value": 1.10573,
           "forecast": false
         },
         {
           "date": "2025-11",
-          "value": 1.09444,
+          "value": 1.09765,
           "forecast": false
         },
         {
           "date": "2025-12",
-          "value": 1.08725,
+          "value": 1.08914,
           "forecast": false
         },
         {
           "date": "2026-01",
-          "value": 1.11001,
+          "value": 1.10983,
           "forecast": false
         },
         {
           "date": "2026-02",
-          "value": 1.09919,
+          "value": 1.09952,
           "forecast": false
         },
         {
           "date": "2026-03",
-          "value": 1.11177,
+          "value": 1.11082,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 1.12346,
+          "value": 1.13211,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 1.11417,
+          "value": 1.12275,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 1.10067,
+          "value": 1.11178,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 1.10759,
+          "value": 1.11599,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 1.10063,
+          "value": 1.10485,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 1.10532,
-          "forecast": true
+          "value": 1.10373,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 1.11494,
+          "value": 1.10909,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 1.12993,
+          "value": 1.11869,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 1.14657,
+          "value": 1.13266,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 1.14886,
+          "value": 1.1356,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 1.17234,
+          "value": 1.15955,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 1.18295,
+          "value": 1.17083,
           "forecast": true
         },
         {
           "date": "2027-04",
-          "value": 1.19266,
+          "value": 1.18207,
           "forecast": true
         },
         {
           "date": "2027-05",
-          "value": 1.2024,
+          "value": 1.19388,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 1.21186,
+          "value": 1.20529,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 1.22053,
+          "value": 1.21559,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 1.22831,
+          "value": 1.2246,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 1.23483,
+          "value": 1.23223,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 1.24073,
+          "value": 1.23859,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 1.2453,
+          "value": 1.24389,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 1.24797,
+          "value": 1.24792,
           "forecast": true
         }
       ]
@@ -4501,112 +4501,112 @@
         },
         {
           "date": "2026-03",
-          "value": 0.19555,
+          "value": 0.1956,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 0.19553,
+          "value": 0.19566,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 0.19918,
+          "value": 0.19929,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 0.2121,
+          "value": 0.21236,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 0.20209,
+          "value": 0.20237,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 0.20516,
+          "value": 0.20302,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 0.20517,
-          "forecast": true
+          "value": 0.20589,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 0.20483,
+          "value": 0.20576,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 0.20462,
+          "value": 0.20563,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 0.20438,
+          "value": 0.20525,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 0.20401,
+          "value": 0.20444,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 0.20401,
-          "forecast": true
-        },
-        {
-          "date": "2027-03",
-          "value": 0.20376,
-          "forecast": true
-        },
-        {
-          "date": "2027-04",
           "value": 0.20379,
           "forecast": true
         },
         {
+          "date": "2027-03",
+          "value": 0.20295,
+          "forecast": true
+        },
+        {
+          "date": "2027-04",
+          "value": 0.20242,
+          "forecast": true
+        },
+        {
           "date": "2027-05",
-          "value": 0.20344,
+          "value": 0.20186,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 0.20271,
+          "value": 0.20124,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 0.2021,
+          "value": 0.20068,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 0.20163,
+          "value": 0.20025,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 0.20131,
+          "value": 0.19994,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 0.20119,
+          "value": 0.19983,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 0.20157,
+          "value": 0.20004,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 0.20241,
+          "value": 0.20053,
           "forecast": true
         }
       ]
@@ -5532,7 +5532,7 @@
         },
         {
           "date": "2024-03",
-          "value": 0.03577,
+          "value": 0.03576,
           "forecast": false
         },
         {
@@ -5557,17 +5557,17 @@
         },
         {
           "date": "2024-08",
-          "value": 0.03307,
+          "value": 0.03308,
           "forecast": false
         },
         {
           "date": "2024-09",
-          "value": 0.0336,
+          "value": 0.03361,
           "forecast": false
         },
         {
           "date": "2024-10",
-          "value": 0.03441,
+          "value": 0.03442,
           "forecast": false
         },
         {
@@ -5582,172 +5582,172 @@
         },
         {
           "date": "2025-01",
-          "value": 0.03445,
+          "value": 0.03444,
           "forecast": false
         },
         {
           "date": "2025-02",
-          "value": 0.03465,
+          "value": 0.03464,
           "forecast": false
         },
         {
           "date": "2025-03",
-          "value": 0.03424,
+          "value": 0.03423,
           "forecast": false
         },
         {
           "date": "2025-04",
-          "value": 0.03394,
+          "value": 0.03392,
           "forecast": false
         },
         {
           "date": "2025-05",
-          "value": 0.03307,
+          "value": 0.03306,
           "forecast": false
         },
         {
           "date": "2025-06",
-          "value": 0.03324,
+          "value": 0.03325,
           "forecast": false
         },
         {
           "date": "2025-07",
-          "value": 0.03303,
+          "value": 0.03302,
           "forecast": false
         },
         {
           "date": "2025-08",
-          "value": 0.03339,
+          "value": 0.03342,
           "forecast": false
         },
         {
           "date": "2025-09",
-          "value": 0.03309,
+          "value": 0.03308,
           "forecast": false
         },
         {
           "date": "2025-10",
-          "value": 0.03408,
+          "value": 0.0341,
           "forecast": false
         },
         {
           "date": "2025-11",
-          "value": 0.03435,
+          "value": 0.03434,
           "forecast": false
         },
         {
           "date": "2025-12",
-          "value": 0.03317,
+          "value": 0.03315,
           "forecast": false
         },
         {
           "date": "2026-01",
-          "value": 0.03137,
+          "value": 0.03132,
           "forecast": false
         },
         {
           "date": "2026-02",
-          "value": 0.03409,
+          "value": 0.03397,
           "forecast": false
         },
         {
           "date": "2026-03",
-          "value": 0.03297,
+          "value": 0.03377,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 0.03309,
+          "value": 0.03334,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 0.03307,
+          "value": 0.03332,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 0.03272,
+          "value": 0.03311,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 0.03272,
+          "value": 0.03303,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 0.032,
+          "value": 0.03228,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 0.03168,
-          "forecast": true
+          "value": 0.03185,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 0.03141,
+          "value": 0.03161,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 0.03121,
+          "value": 0.03141,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 0.03107,
+          "value": 0.03127,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 0.03092,
+          "value": 0.03111,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 0.03097,
+          "value": 0.03115,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 0.03096,
-          "forecast": true
-        },
-        {
-          "date": "2027-04",
-          "value": 0.03098,
-          "forecast": true
-        },
-        {
-          "date": "2027-05",
-          "value": 0.03101,
-          "forecast": true
-        },
-        {
-          "date": "2027-06",
-          "value": 0.03106,
-          "forecast": true
-        },
-        {
-          "date": "2027-07",
           "value": 0.03113,
           "forecast": true
         },
         {
-          "date": "2027-08",
+          "date": "2027-04",
+          "value": 0.03113,
+          "forecast": true
+        },
+        {
+          "date": "2027-05",
+          "value": 0.03115,
+          "forecast": true
+        },
+        {
+          "date": "2027-06",
+          "value": 0.03117,
+          "forecast": true
+        },
+        {
+          "date": "2027-07",
           "value": 0.03121,
           "forecast": true
         },
         {
+          "date": "2027-08",
+          "value": 0.03127,
+          "forecast": true
+        },
+        {
           "date": "2027-09",
-          "value": 0.0313,
+          "value": 0.03135,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 0.03142,
+          "value": 0.03143,
           "forecast": true
         },
         {
@@ -6673,242 +6673,242 @@
         },
         {
           "date": "2024-01",
-          "value": 2.06422,
+          "value": 2.06423,
           "forecast": false
         },
         {
           "date": "2024-02",
-          "value": 2.17004,
+          "value": 2.16998,
           "forecast": false
         },
         {
           "date": "2024-03",
-          "value": 2.15635,
+          "value": 2.15627,
           "forecast": false
         },
         {
           "date": "2024-04",
-          "value": 2.1539,
+          "value": 2.15386,
           "forecast": false
         },
         {
           "date": "2024-05",
-          "value": 2.15467,
+          "value": 2.15459,
           "forecast": false
         },
         {
           "date": "2024-06",
-          "value": 2.11978,
+          "value": 2.1197,
           "forecast": false
         },
         {
           "date": "2024-07",
-          "value": 2.10744,
+          "value": 2.10772,
           "forecast": false
         },
         {
           "date": "2024-08",
-          "value": 2.12886,
+          "value": 2.12891,
           "forecast": false
         },
         {
           "date": "2024-09",
-          "value": 2.13924,
+          "value": 2.13928,
           "forecast": false
         },
         {
           "date": "2024-10",
-          "value": 2.16684,
+          "value": 2.16691,
           "forecast": false
         },
         {
           "date": "2024-11",
-          "value": 2.2122,
+          "value": 2.21226,
           "forecast": false
         },
         {
           "date": "2024-12",
-          "value": 2.19106,
+          "value": 2.19112,
           "forecast": false
         },
         {
           "date": "2025-01",
-          "value": 2.101,
+          "value": 2.10102,
           "forecast": false
         },
         {
           "date": "2025-02",
-          "value": 2.10402,
+          "value": 2.10409,
           "forecast": false
         },
         {
           "date": "2025-03",
-          "value": 2.14611,
+          "value": 2.14618,
           "forecast": false
         },
         {
           "date": "2025-04",
-          "value": 2.13451,
+          "value": 2.13459,
           "forecast": false
         },
         {
           "date": "2025-05",
-          "value": 2.14458,
+          "value": 2.14466,
           "forecast": false
         },
         {
           "date": "2025-06",
-          "value": 2.13341,
+          "value": 2.13348,
           "forecast": false
         },
         {
           "date": "2025-07",
-          "value": 2.11521,
+          "value": 2.11537,
           "forecast": false
         },
         {
           "date": "2025-08",
-          "value": 2.10373,
+          "value": 2.10401,
           "forecast": false
         },
         {
           "date": "2025-09",
-          "value": 2.1132,
+          "value": 2.11306,
           "forecast": false
         },
         {
           "date": "2025-10",
-          "value": 2.10467,
+          "value": 2.1046,
           "forecast": false
         },
         {
           "date": "2025-11",
-          "value": 2.05652,
+          "value": 2.05668,
           "forecast": false
         },
         {
           "date": "2025-12",
-          "value": 2.06742,
+          "value": 2.06725,
           "forecast": false
         },
         {
           "date": "2026-01",
-          "value": 1.9538,
+          "value": 1.95336,
           "forecast": false
         },
         {
           "date": "2026-02",
-          "value": 2.01049,
+          "value": 2.00952,
           "forecast": false
         },
         {
           "date": "2026-03",
-          "value": 2.0415,
+          "value": 2.04091,
           "forecast": false
         },
         {
           "date": "2026-04",
-          "value": 2.03385,
+          "value": 2.03411,
           "forecast": false
         },
         {
           "date": "2026-05",
-          "value": 2.05187,
+          "value": 2.05122,
           "forecast": false
         },
         {
           "date": "2026-06",
-          "value": 2.05877,
+          "value": 2.06125,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 2.07977,
+          "value": 2.07552,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 2.04926,
+          "value": 2.08293,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 2.03968,
-          "forecast": true
+          "value": 2.07729,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 2.03769,
+          "value": 2.07376,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 2.04146,
+          "value": 2.07329,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 2.04841,
+          "value": 2.07951,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 2.05668,
+          "value": 2.08338,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 2.06587,
+          "value": 2.08728,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 2.07592,
+          "value": 2.09095,
           "forecast": true
         },
         {
           "date": "2027-04",
-          "value": 2.0876,
+          "value": 2.0948,
           "forecast": true
         },
         {
           "date": "2027-05",
-          "value": 2.10013,
+          "value": 2.09803,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 2.11261,
+          "value": 2.10294,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 2.12504,
+          "value": 2.10826,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 2.13726,
+          "value": 2.11377,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 2.14877,
+          "value": 2.12086,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 2.15934,
+          "value": 2.12698,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 2.16791,
+          "value": 2.13209,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 2.17442,
+          "value": 2.13731,
           "forecast": true
         }
       ]
@@ -9104,97 +9104,97 @@
         },
         {
           "date": "2026-06",
-          "value": 2.04222,
+          "value": 2.04199,
           "forecast": false
         },
         {
           "date": "2026-07",
-          "value": 2.04339,
+          "value": 2.04317,
           "forecast": false
         },
         {
           "date": "2026-08",
-          "value": 2.05742,
+          "value": 2.07459,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 2.04552,
-          "forecast": true
+          "value": 2.08033,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 2.00646,
+          "value": 1.81399,
           "forecast": true
         },
         {
           "date": "2026-11",
-          "value": 1.99218,
+          "value": 1.99419,
           "forecast": true
         },
         {
           "date": "2026-12",
-          "value": 2.00399,
+          "value": 2.02419,
           "forecast": true
         },
         {
           "date": "2027-01",
-          "value": 1.99402,
+          "value": 2.01393,
           "forecast": true
         },
         {
           "date": "2027-02",
-          "value": 1.98701,
+          "value": 2.00664,
           "forecast": true
         },
         {
           "date": "2027-03",
-          "value": 1.97779,
+          "value": 1.99716,
           "forecast": true
         },
         {
           "date": "2027-04",
-          "value": 1.96942,
+          "value": 1.98854,
           "forecast": true
         },
         {
           "date": "2027-05",
-          "value": 1.95984,
+          "value": 1.97871,
           "forecast": true
         },
         {
           "date": "2027-06",
-          "value": 1.93729,
+          "value": 1.95582,
           "forecast": true
         },
         {
           "date": "2027-07",
-          "value": 1.92233,
+          "value": 1.94061,
           "forecast": true
         },
         {
           "date": "2027-08",
-          "value": 1.87416,
+          "value": 1.89188,
           "forecast": true
         },
         {
           "date": "2027-09",
-          "value": 1.72555,
+          "value": 1.74177,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 1.75949,
+          "value": 1.77594,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 1.85735,
+          "value": 1.87461,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 1.88356,
+          "value": 1.90096,
           "forecast": true
         }
       ]
@@ -11400,87 +11400,87 @@
         },
         {
           "date": "2026-08",
-          "value": 0.427,
+          "value": 0.42674,
           "forecast": false
         },
         {
           "date": "2026-09",
-          "value": 0.461,
-          "forecast": true
+          "value": 0.464,
+          "forecast": false
         },
         {
           "date": "2026-10",
-          "value": 0.511,
-          "forecast": true
-        },
-        {
-          "date": "2026-11",
-          "value": 0.523,
-          "forecast": true
-        },
-        {
-          "date": "2026-12",
-          "value": 0.521,
-          "forecast": true
-        },
-        {
-          "date": "2027-01",
-          "value": 0.525,
-          "forecast": true
-        },
-        {
-          "date": "2027-02",
-          "value": 0.512,
-          "forecast": true
-        },
-        {
-          "date": "2027-03",
-          "value": 0.512,
-          "forecast": true
-        },
-        {
-          "date": "2027-04",
-          "value": 0.507,
-          "forecast": true
-        },
-        {
-          "date": "2027-05",
-          "value": 0.509,
-          "forecast": true
-        },
-        {
-          "date": "2027-06",
-          "value": 0.51,
-          "forecast": true
-        },
-        {
-          "date": "2027-07",
-          "value": 0.471,
-          "forecast": true
-        },
-        {
-          "date": "2027-08",
           "value": 0.487,
           "forecast": true
         },
         {
+          "date": "2026-11",
+          "value": 0.514,
+          "forecast": true
+        },
+        {
+          "date": "2026-12",
+          "value": 0.517,
+          "forecast": true
+        },
+        {
+          "date": "2027-01",
+          "value": 0.521,
+          "forecast": true
+        },
+        {
+          "date": "2027-02",
+          "value": 0.509,
+          "forecast": true
+        },
+        {
+          "date": "2027-03",
+          "value": 0.51,
+          "forecast": true
+        },
+        {
+          "date": "2027-04",
+          "value": 0.505,
+          "forecast": true
+        },
+        {
+          "date": "2027-05",
+          "value": 0.507,
+          "forecast": true
+        },
+        {
+          "date": "2027-06",
+          "value": 0.508,
+          "forecast": true
+        },
+        {
+          "date": "2027-07",
+          "value": 0.457,
+          "forecast": true
+        },
+        {
+          "date": "2027-08",
+          "value": 0.485,
+          "forecast": true
+        },
+        {
           "date": "2027-09",
-          "value": 0.498,
+          "value": 0.499,
           "forecast": true
         },
         {
           "date": "2027-10",
-          "value": 0.524,
+          "value": 0.52,
           "forecast": true
         },
         {
           "date": "2027-11",
-          "value": 0.526,
+          "value": 0.52,
           "forecast": true
         },
         {
           "date": "2027-12",
-          "value": 0.529,
+          "value": 0.523,
           "forecast": true
         }
       ]
