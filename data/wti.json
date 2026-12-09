@@ -4,7 +4,7 @@
   "source": "U.S. Energy Information Administration (EIA), series RWTC",
   "series_id": "RWTC",
   "frequency": "monthly",
-  "last_updated": "2026-12-08 22:36",
+  "last_updated": "2026-12-09 05:57",
   "real_available": true,
   "real_note": "Real prices in 2026-10 dollars, inflation-adjusted via FRED series CPIAUCSL.",
   "latest": {
@@ -13,8 +13,8 @@
     "real": 102.07
   },
   "spot_latest": {
-    "date": "2026-12-08",
-    "price": 82.28,
+    "date": "2026-12-09",
+    "price": 82.3,
     "source": "NYMEX front-month (CME/Yahoo)"
   },
   "spot_recent": [
