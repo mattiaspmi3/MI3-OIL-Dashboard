@@ -1,13 +1,9 @@
 {
   "available": true,
-  "last_updated": "2026-12-02 05:04",
+  "last_updated": "2027-01-01 16:09",
   "source": "FRED series SP500 (S&P 500 index, monthly)",
-  "note": "FRED series SP500, monthly, 2016-12..2026-11 (FRED history ~10 years).",
+  "note": "FRED series SP500, monthly, 2017-01..2026-12 (FRED history ~10 years).",
   "data": [
-    {
-      "date": "2016-12",
-      "value": 2246.63
-    },
     {
       "date": "2017-01",
       "value": 2275.12
@@ -483,6 +479,10 @@
     {
       "date": "2026-11",
       "value": 7390.2
+    },
+    {
+      "date": "2026-12",
+      "value": 7253.78
     }
   ],
   "nasdaq": [
@@ -3161,13 +3161,13 @@
     {
       "date": "2026-11",
       "value": 24561.871
+    },
+    {
+      "date": "2026-12",
+      "value": 24349.456
     }
   ],
   "dow": [
-    {
-      "date": "2016-12",
-      "value": 19738.45
-    },
     {
       "date": "2017-01",
       "value": 19908.15
@@ -3643,6 +3643,10 @@
     {
       "date": "2026-11",
       "value": 51144.71
+    },
+    {
+      "date": "2026-12",
+      "value": 49885.14
     }
   ],
   "markets_note": "Indices from FRED: SP500, NASDAQCOM, DJIA. Monthly."
